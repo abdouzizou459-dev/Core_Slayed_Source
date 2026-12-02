@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>TacPanelLoop.Core</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net8.0-windows7.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="TacPanelLoop.Contracts">
+      <HintPath>../TAC Panel Loop/Dumps/TacPanelLoop.Contracts.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management">
+      <HintPath>../TAC Panel Loop/Dumps/System.Management.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
